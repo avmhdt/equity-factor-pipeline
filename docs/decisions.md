@@ -6,8 +6,8 @@ Owner decisions copied from `DECISIONS.md` on 2026-11-01, followed by choices ma
 
 ### Plan and merging
 
-- **Scope:** project 1 of 15, for researcher and developer job applications, built a few at a time with no fixed date.
-- **Merging:** agents push feature branches and open PRs. PRs merge automatically once CI is green. Branch protection and auto-merge are turned on once CI exists (M1).
+- **Scope:** a research project, built a milestone at a time with no fixed date.
+- **Merging:** work goes through feature branches and PRs, which merge automatically once CI is green. Branch protection and auto-merge are turned on once CI exists (M1).
 
 ### Identity and access
 
@@ -21,7 +21,7 @@ Owner decisions copied from `DECISIONS.md` on 2026-11-01, followed by choices ma
   - Base URL `https://api.sharadar.com/v1.0`, key in `SHARADAR_API_KEY`, sent in the `x-api-key` header so it stays out of URLs and logs.
   - Tables `stocks` (SEP), `fundamentals` (SF1), `tickers`, `actions`. Bulk zips with `years=full`.
   - `actions` has no delisting-return field, so the adjustment for missing delisting returns stays (DQ-08).
-- **Licence (P-10):** Personal Use License. Sharadar replied in writing on 2026-10-31 that public code, aggregate results, job applications, aggregate cross-checks and hosted coding tools are allowed. Publishing stays aggregate-only, with no security-level data (D-13).
+- **Licence (P-10):** Personal Use License. Sharadar replied in writing on 2026-10-31 that public code, aggregate results and aggregate cross-checks are allowed. Publishing stays aggregate-only, with no security-level data (D-13).
 - **Stooq (P-12):** the snapshot at `E:\trading-strategy-brainstorm\data\stooq` is dev only and labelled so.
 
 ### Money

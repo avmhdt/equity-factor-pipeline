@@ -286,7 +286,7 @@ uv run efp rebuild --config configs/headline.yaml
 - [x] Delisted stocks are in the universe, and a survivors-only comparison shows the size of the bias you avoided. (FR-10, AC-W-03)
 - [x] The full pipeline reproduces from raw data with one command on a clean machine. (FR-29, AC-W-04)
 
-### Impresses hirers
+### Depth
 
 - [x] Replicate {{spec.min_replicated}}+ published anomalies and show post-publication decay, in line with McLean and Pontiff (2016). (FR-26, FR-27, AC-H-01, AC-H-02)
 - [x] Judge significance against the t > {{spec.hurdle}} multiple-testing hurdle of Harvey, Liu and Zhu (2016), not t > {{spec.weak_hurdle}}. (FR-28, AC-H-03)
